@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BetterFriend</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Georgia, "Times New Roman", serif;
+        background: #f7f3ea;
+        color: #1f2933;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at top, rgba(211, 177, 120, 0.35), transparent 35%),
+          linear-gradient(135deg, #f7f3ea, #e6edf5);
+      }
+
+      main {
+        width: min(90vw, 720px);
+        padding: 3rem;
+        border: 1px solid rgba(31, 41, 51, 0.12);
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.72);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 24px 60px rgba(31, 41, 51, 0.12);
+        text-align: center;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(3rem, 7vw, 5rem);
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+      }
+
+      p {
+        margin: 1rem 0 0;
+        font-size: clamp(1rem, 2vw, 1.25rem);
+        color: #52606d;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Hello, world.</h1>
+      <p>BetterFriend is live on Vercel.</p>
+    </main>
+  </body>
+</html>
